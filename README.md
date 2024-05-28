@@ -1,5 +1,11 @@
 # Animal Re-ID 
 
+## Paper
+
+This repository is the official implementation of the paper [Addressing the Elephant in the Room: Robust Animal Re-Identification with Unsupervised Part-Based Feature Alignment](https://arxiv.org/abs/2405.13781v1), accepted to CVPR workshop CV4Animals 2024.
+
+
+![Model Description](./figs/model_architecture.png)
 
 
 ## Getting Started
